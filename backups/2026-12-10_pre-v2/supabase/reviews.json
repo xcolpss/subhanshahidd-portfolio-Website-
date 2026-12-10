@@ -1,0 +1,79 @@
+﻿[
+    {
+        "id":  "f2c4df3a-bbe4-4833-a16d-3b389b2734ae",
+        "client_name":  "Andreas",
+        "client_role":  "Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "I cannot speak highly enough of the amazing service provided by Subhan Shahid. I HIGHLY recommend him to anyone who has big ideas or challenging concepts they need to bring to life. Subhan is truly a master digital designer who possesses an incredible ability to translate complex visions into stunning realities. It was an absolute pleasure to work with him from start to finish. I am extremely grateful for his expertise and utterly satisfied with the results!",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "d493082e-250b-4400-a452-7a7eb4e6656d",
+        "client_name":  "Cullen",
+        "client_role":  "Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Subhan has been a real pleasure to deal with. He works quickly, is open to all sorts of feedback, and he\u0027s always got interesting suggestions that I otherwise wouldn\u0027t have considered. To top it all off, he\u0027s a genuinely good man who won\u0027t rest until you are completely satisfied with the final product. I highly recommend this freelancer.",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "ab33cfb2-6b5d-461d-b3c6-fdaf6a316b3b",
+        "client_name":  "Dave",
+        "client_role":  "VFX \u0026 CGI • Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Subhan does great work and is a great professional. He is constantly trying to find ways to improve and grow my project.",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "df995b55-e0f1-4d52-af3b-e8128aab423d",
+        "client_name":  "Prasad",
+        "client_role":  "Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Good helpful resource. Will work with him again",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "a6bc6e92-7168-4c12-9d0f-2d11e4b0cd65",
+        "client_name":  "Roddy Hanson",
+        "client_role":  "Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Love working with Subhan he always does a great job.",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "d096d0fb-ab3b-46a0-91d8-1697264d0f6a",
+        "client_name":  "Dave",
+        "client_role":  "Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Subhan was pleasure to work with. His attention to details is great, his commutation is amazing, and he is the ultimate professional. I will be working with Subhan again in the future!",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    },
+    {
+        "id":  "28c40dd5-bfd9-4671-a979-aa324b417fa4",
+        "client_name":  "Avi Cohen",
+        "client_role":  "Photoshop Artist • Upwork",
+        "company":  "",
+        "avatar_url":  null,
+        "rating":  5,
+        "review_text":  "Subhan has been a real pleasure to deal with. He works quickly, is open to all sorts of feedback, and he\u0027s always got interesting suggestions that I otherwise wouldn\u0027t have considered. To top it all off, he\u0027s a genuinely good man who won\u0027t rest until you are completely satisfied with the final product. I highly recommend this freelancer.",
+        "verified":  true,
+        "created_at":  "2026-09-29T14:52:14.004801+00:00"
+    }
+]

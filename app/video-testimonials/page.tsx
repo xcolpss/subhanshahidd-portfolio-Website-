@@ -1,43 +1,40 @@
-﻿import { supabase } from '@/lib/supabaseClient';
-import Navbar from '@/components/Navbar';
-import VideoCard from '@/components/ui/VideoCard';
-import Link from 'next/link';
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/footer";
+import VideoTestimonialsCarousel from "@/components/v2/VideoTestimonialsCarousel";
+import { getPublicPortfolioData } from "@/lib/data/store";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
-export default async function AllVideoTestimonialsPage() {
-  const { data: testimonials } = await supabase
-    .from('video_testimonials')
-    .select('*')
-    .order('created_at', { ascending: false });
+export const metadata: Metadata = {
+  title: "Video Testimonials",
+  alternates: { canonical: "/video-testimonials" },
+};
+
+export default async function VideoTestimonialsPage() {
+  const data = await getPublicPortfolioData();
 
   return (
-    <main className="min-h-screen bg-[#0e0e10] text-neutral-100 font-sans selection:bg-yellow-400 selection:text-neutral-950 pt-28 pb-20 px-6">
-      <Navbar />
-      <div className="max-w-6xl mx-auto">
-        <Link href="/" className="inline-flex items-center text-xs font-mono text-yellow-400 uppercase tracking-widest mb-8 hover:underline">
-          &larr; Back to Portfolio
-        </Link>
-
-        <h1 className="text-4xl md:text-6xl font-black text-white tracking-tight mb-4">
-          ALL VIDEO <span className="text-yellow-400">TESTIMONIALS.</span>
-        </h1>
-        <p className="text-neutral-400 text-sm max-w-xl mb-14">
-          Watch verified short client reviews and production endorsements.
-        </p>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {testimonials?.map((v) => (
-            <VideoCard
-              key={v.id}
-              youtubeId={v.youtube_id}
-              title={v.client_name}
-              subtitle={v.company}
-              aspectRatio={v.aspect_ratio}
-            />
-          ))}
+    <div className="flex min-h-screen flex-col">
+      <Navbar brandMark={data.profile.brand_mark} cvUrl={data.profile.cv_url} />
+      <main id="main-content" className="flex-1">
+        <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-cobalt hover:underline"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            Back to Studio
+          </Link>
         </div>
-      </div>
-    </main>
+        <VideoTestimonialsCarousel
+          videoTestimonials={data.videoTestimonials}
+          showAllLink={false}
+        />
+      </main>
+      <Footer profile={data.profile} />
+    </div>
   );
 }

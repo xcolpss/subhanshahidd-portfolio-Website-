@@ -1,0 +1,338 @@
+﻿[
+    {
+        "filename":  "hero.jpg",
+        "original_path":  "public/hero.jpg",
+        "web_path":  "/hero.jpg",
+        "size_bytes":  60510,
+        "sha256":  "D8F75B9BB11331456C66719972238F987F32DF7E4D582EE534926FEDA22800C7"
+    },
+    {
+        "filename":  "logo.png",
+        "original_path":  "public/logo.png",
+        "web_path":  "/logo.png",
+        "size_bytes":  5350,
+        "sha256":  "CD8A54D20A3BC39D4538A017A1BE2C087824E55E0E09CF0442FE92BE417C2166"
+    },
+    {
+        "filename":  "SubhanShahid-CV.pdf",
+        "original_path":  "public/SubhanShahid-CV.pdf",
+        "web_path":  "/SubhanShahid-CV.pdf",
+        "size_bytes":  112385,
+        "sha256":  "5F764F2D3157474175C1A48F112A0CC936E0440A307F0C8D1CE5FBF551545BF3"
+    },
+    {
+        "filename":  "p01.jpg",
+        "original_path":  "public/photos/p01.jpg",
+        "web_path":  "/photos/p01.jpg",
+        "size_bytes":  174585,
+        "sha256":  "780EFD74B1B0536BFFA89357F4F7372485162C3E066DCEEAA8C59D6E7150DAD9"
+    },
+    {
+        "filename":  "p02.jpg",
+        "original_path":  "public/photos/p02.jpg",
+        "web_path":  "/photos/p02.jpg",
+        "size_bytes":  144871,
+        "sha256":  "B5E2E139F624F90080CD7CB8CC0AD9BA992B93EAEEB3045A0C69CC9A761B2529"
+    },
+    {
+        "filename":  "p03.jpg",
+        "original_path":  "public/photos/p03.jpg",
+        "web_path":  "/photos/p03.jpg",
+        "size_bytes":  187226,
+        "sha256":  "260B1F2163AA7A09B01F3E4DF662CF054B9366E201E164C1BE37BD601755B3C9"
+    },
+    {
+        "filename":  "p04.jpg",
+        "original_path":  "public/photos/p04.jpg",
+        "web_path":  "/photos/p04.jpg",
+        "size_bytes":  1079355,
+        "sha256":  "31BBD3762D70D98FC0E6DCF0AF2E5930BD419D1FC724E8B09B03AE4F139EC68E"
+    },
+    {
+        "filename":  "p05.jpg",
+        "original_path":  "public/photos/p05.jpg",
+        "web_path":  "/photos/p05.jpg",
+        "size_bytes":  849268,
+        "sha256":  "5DB2878586F8E766C18AB0E6C6B0FB7C30E4FBA6F20348B3A381B04641FC0CFD"
+    },
+    {
+        "filename":  "p06.jpg",
+        "original_path":  "public/photos/p06.jpg",
+        "web_path":  "/photos/p06.jpg",
+        "size_bytes":  738783,
+        "sha256":  "AF7D3F886FA326A4F485310C4B930499132F2ED224AA7D6FB1169E9CAFCC346B"
+    },
+    {
+        "filename":  "p07.jpg",
+        "original_path":  "public/photos/p07.jpg",
+        "web_path":  "/photos/p07.jpg",
+        "size_bytes":  216305,
+        "sha256":  "A6902DB936A7B49C44B295513428FBB16B68E55EE9FEF3C91A8F6AEC5BF68214"
+    },
+    {
+        "filename":  "p08.jpg",
+        "original_path":  "public/photos/p08.jpg",
+        "web_path":  "/photos/p08.jpg",
+        "size_bytes":  156996,
+        "sha256":  "4A85D06F1DCBF7F497CA9539012B7357EB4CC5A0B9B3CD69909A5618C6CD680B"
+    },
+    {
+        "filename":  "p09.jpg",
+        "original_path":  "public/photos/p09.jpg",
+        "web_path":  "/photos/p09.jpg",
+        "size_bytes":  241686,
+        "sha256":  "3A40265B31D63B4F42C6E2822FF9811216DD3C580298FCDD48452B887B0E061A"
+    },
+    {
+        "filename":  "s01.jpeg",
+        "original_path":  "public/showcase/3d-stills/s01.jpeg",
+        "web_path":  "/showcase/3d-stills/s01.jpeg",
+        "size_bytes":  133746,
+        "sha256":  "961377C82BAFE0CEB549A65A9EE7484713DE8A64D8AE208172BEA48D051E1CDA"
+    },
+    {
+        "filename":  "s02.jpeg",
+        "original_path":  "public/showcase/3d-stills/s02.jpeg",
+        "web_path":  "/showcase/3d-stills/s02.jpeg",
+        "size_bytes":  116711,
+        "sha256":  "C6B2058A6B88C7C9192F3474D35E3FF1F453BEC88A84E8DC3E33F615D5B592BD"
+    },
+    {
+        "filename":  "s03.jpeg",
+        "original_path":  "public/showcase/3d-stills/s03.jpeg",
+        "web_path":  "/showcase/3d-stills/s03.jpeg",
+        "size_bytes":  91736,
+        "sha256":  "57B66D7EEDA3B093F04E30A32B53AE78F49FA4591F8463FDF524948599C270EC"
+    },
+    {
+        "filename":  "p01.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p01.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p01.jpg",
+        "size_bytes":  174585,
+        "sha256":  "780EFD74B1B0536BFFA89357F4F7372485162C3E066DCEEAA8C59D6E7150DAD9"
+    },
+    {
+        "filename":  "p02.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p02.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p02.jpg",
+        "size_bytes":  144871,
+        "sha256":  "B5E2E139F624F90080CD7CB8CC0AD9BA992B93EAEEB3045A0C69CC9A761B2529"
+    },
+    {
+        "filename":  "p03.jpeg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p03.jpeg",
+        "web_path":  "/showcase/3d-stills/public/photos/p03.jpeg",
+        "size_bytes":  187226,
+        "sha256":  "260B1F2163AA7A09B01F3E4DF662CF054B9366E201E164C1BE37BD601755B3C9"
+    },
+    {
+        "filename":  "p04.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p04.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p04.jpg",
+        "size_bytes":  1079355,
+        "sha256":  "31BBD3762D70D98FC0E6DCF0AF2E5930BD419D1FC724E8B09B03AE4F139EC68E"
+    },
+    {
+        "filename":  "p05.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p05.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p05.jpg",
+        "size_bytes":  849268,
+        "sha256":  "5DB2878586F8E766C18AB0E6C6B0FB7C30E4FBA6F20348B3A381B04641FC0CFD"
+    },
+    {
+        "filename":  "p06.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p06.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p06.jpg",
+        "size_bytes":  738783,
+        "sha256":  "AF7D3F886FA326A4F485310C4B930499132F2ED224AA7D6FB1169E9CAFCC346B"
+    },
+    {
+        "filename":  "p07.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p07.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p07.jpg",
+        "size_bytes":  216305,
+        "sha256":  "A6902DB936A7B49C44B295513428FBB16B68E55EE9FEF3C91A8F6AEC5BF68214"
+    },
+    {
+        "filename":  "p08.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p08.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p08.jpg",
+        "size_bytes":  156996,
+        "sha256":  "4A85D06F1DCBF7F497CA9539012B7357EB4CC5A0B9B3CD69909A5618C6CD680B"
+    },
+    {
+        "filename":  "p09.jpg",
+        "original_path":  "public/showcase/3d-stills/public/photos/p09.jpg",
+        "web_path":  "/showcase/3d-stills/public/photos/p09.jpg",
+        "size_bytes":  241686,
+        "sha256":  "3A40265B31D63B4F42C6E2822FF9811216DD3C580298FCDD48452B887B0E061A"
+    },
+    {
+        "filename":  "s01.jpeg",
+        "original_path":  "public/showcase/3d-stills/public/stills/s01.jpeg",
+        "web_path":  "/showcase/3d-stills/public/stills/s01.jpeg",
+        "size_bytes":  133746,
+        "sha256":  "961377C82BAFE0CEB549A65A9EE7484713DE8A64D8AE208172BEA48D051E1CDA"
+    },
+    {
+        "filename":  "s02.jpeg",
+        "original_path":  "public/showcase/3d-stills/public/stills/s02.jpeg",
+        "web_path":  "/showcase/3d-stills/public/stills/s02.jpeg",
+        "size_bytes":  116711,
+        "sha256":  "C6B2058A6B88C7C9192F3474D35E3FF1F453BEC88A84E8DC3E33F615D5B592BD"
+    },
+    {
+        "filename":  "s03.jpeg",
+        "original_path":  "public/showcase/3d-stills/public/stills/s03.jpeg",
+        "web_path":  "/showcase/3d-stills/public/stills/s03.jpeg",
+        "size_bytes":  91736,
+        "sha256":  "57B66D7EEDA3B093F04E30A32B53AE78F49FA4591F8463FDF524948599C270EC"
+    },
+    {
+        "filename":  "p01.jpg",
+        "original_path":  "public/showcase/photos/p01.jpg",
+        "web_path":  "/showcase/photos/p01.jpg",
+        "size_bytes":  174585,
+        "sha256":  "780EFD74B1B0536BFFA89357F4F7372485162C3E066DCEEAA8C59D6E7150DAD9"
+    },
+    {
+        "filename":  "p02.jpg",
+        "original_path":  "public/showcase/photos/p02.jpg",
+        "web_path":  "/showcase/photos/p02.jpg",
+        "size_bytes":  144871,
+        "sha256":  "B5E2E139F624F90080CD7CB8CC0AD9BA992B93EAEEB3045A0C69CC9A761B2529"
+    },
+    {
+        "filename":  "p03.jpeg",
+        "original_path":  "public/showcase/photos/p03.jpeg",
+        "web_path":  "/showcase/photos/p03.jpeg",
+        "size_bytes":  187226,
+        "sha256":  "260B1F2163AA7A09B01F3E4DF662CF054B9366E201E164C1BE37BD601755B3C9"
+    },
+    {
+        "filename":  "p04.jpg",
+        "original_path":  "public/showcase/photos/p04.jpg",
+        "web_path":  "/showcase/photos/p04.jpg",
+        "size_bytes":  1079355,
+        "sha256":  "31BBD3762D70D98FC0E6DCF0AF2E5930BD419D1FC724E8B09B03AE4F139EC68E"
+    },
+    {
+        "filename":  "p05.jpg",
+        "original_path":  "public/showcase/photos/p05.jpg",
+        "web_path":  "/showcase/photos/p05.jpg",
+        "size_bytes":  849268,
+        "sha256":  "5DB2878586F8E766C18AB0E6C6B0FB7C30E4FBA6F20348B3A381B04641FC0CFD"
+    },
+    {
+        "filename":  "p06.jpg",
+        "original_path":  "public/showcase/photos/p06.jpg",
+        "web_path":  "/showcase/photos/p06.jpg",
+        "size_bytes":  738783,
+        "sha256":  "AF7D3F886FA326A4F485310C4B930499132F2ED224AA7D6FB1169E9CAFCC346B"
+    },
+    {
+        "filename":  "p07.jpg",
+        "original_path":  "public/showcase/photos/p07.jpg",
+        "web_path":  "/showcase/photos/p07.jpg",
+        "size_bytes":  216305,
+        "sha256":  "A6902DB936A7B49C44B295513428FBB16B68E55EE9FEF3C91A8F6AEC5BF68214"
+    },
+    {
+        "filename":  "p08.jpg",
+        "original_path":  "public/showcase/photos/p08.jpg",
+        "web_path":  "/showcase/photos/p08.jpg",
+        "size_bytes":  156996,
+        "sha256":  "4A85D06F1DCBF7F497CA9539012B7357EB4CC5A0B9B3CD69909A5618C6CD680B"
+    },
+    {
+        "filename":  "p09.jpg",
+        "original_path":  "public/showcase/photos/p09.jpg",
+        "web_path":  "/showcase/photos/p09.jpg",
+        "size_bytes":  241686,
+        "sha256":  "3A40265B31D63B4F42C6E2822FF9811216DD3C580298FCDD48452B887B0E061A"
+    },
+    {
+        "filename":  "aftereffects.png",
+        "original_path":  "public/skills/aftereffects.png",
+        "web_path":  "/skills/aftereffects.png",
+        "size_bytes":  10066,
+        "sha256":  "0546D88CAE0C4CCD9EE3F980812573635CEA265B4597CA7FF4AE4F9802BBD201"
+    },
+    {
+        "filename":  "blender.png",
+        "original_path":  "public/skills/blender.png",
+        "web_path":  "/skills/blender.png",
+        "size_bytes":  19962,
+        "sha256":  "E3B03233A6D80ED0123C555F84CF49CF0A5587A519D58418C8787B2A7D5B16B5"
+    },
+    {
+        "filename":  "davinci.png",
+        "original_path":  "public/skills/davinci.png",
+        "web_path":  "/skills/davinci.png",
+        "size_bytes":  107367,
+        "sha256":  "7BC2634F90B9E105603C0C5091999AE27E13B8CFC24929526442D9E1D6F13EBE"
+    },
+    {
+        "filename":  "photoshop.png",
+        "original_path":  "public/skills/photoshop.png",
+        "web_path":  "/skills/photoshop.png",
+        "size_bytes":  8230,
+        "sha256":  "41B0783F2D4F7BE848C5BC87F570FD6C22A0A1ABFBEE4451E64D5C02382D55D0"
+    },
+    {
+        "filename":  "premierepro.png",
+        "original_path":  "public/skills/premierepro.png",
+        "web_path":  "/skills/premierepro.png",
+        "size_bytes":  5919,
+        "sha256":  "55A453CC319393B855F3AD598C4D42E714908CFEB3AE4A3C6D663F3EF44A2B96"
+    },
+    {
+        "filename":  "unrealengine.png",
+        "original_path":  "public/skills/unrealengine.png",
+        "web_path":  "/skills/unrealengine.png",
+        "size_bytes":  24455,
+        "sha256":  "457E747631E6A5AFF41041CE83349496A256D3801F8D0293D610A284CFA9B599"
+    },
+    {
+        "filename":  "s01.jpg",
+        "original_path":  "public/stills/s01.jpg",
+        "web_path":  "/stills/s01.jpg",
+        "size_bytes":  133746,
+        "sha256":  "961377C82BAFE0CEB549A65A9EE7484713DE8A64D8AE208172BEA48D051E1CDA"
+    },
+    {
+        "filename":  "s02.jpg",
+        "original_path":  "public/stills/s02.jpg",
+        "web_path":  "/stills/s02.jpg",
+        "size_bytes":  116711,
+        "sha256":  "C6B2058A6B88C7C9192F3474D35E3FF1F453BEC88A84E8DC3E33F615D5B592BD"
+    },
+    {
+        "filename":  "s03.jpg",
+        "original_path":  "public/stills/s03.jpg",
+        "web_path":  "/stills/s03.jpg",
+        "size_bytes":  91736,
+        "sha256":  "57B66D7EEDA3B093F04E30A32B53AE78F49FA4591F8463FDF524948599C270EC"
+    },
+    {
+        "filename":  "promo.jpg",
+        "original_path":  "public/thumbnails/promo.jpg",
+        "web_path":  "/thumbnails/promo.jpg",
+        "size_bytes":  76179,
+        "sha256":  "FD8ADC0520B078C9AAB197B943737BB700A32067CC7B21CB36E62C53F7BDE514"
+    },
+    {
+        "filename":  "serenity.jpg",
+        "original_path":  "public/thumbnails/serenity.jpg",
+        "web_path":  "/thumbnails/serenity.jpg",
+        "size_bytes":  43280,
+        "sha256":  "BA12579C077D213441875B35714DE40564511D203E14B965BB8C9C445258918B"
+    },
+    {
+        "filename":  "vfx.jpg",
+        "original_path":  "public/thumbnails/vfx.jpg",
+        "web_path":  "/thumbnails/vfx.jpg",
+        "size_bytes":  60510,
+        "sha256":  "D8F75B9BB11331456C66719972238F987F32DF7E4D582EE534926FEDA22800C7"
+    }
+]

@@ -12,6 +12,10 @@ pnpm*.log*
 .env*.local
 .vercel
 
+# Local dev CMS database & uploaded test media
+data/local/
+public/uploads/
+
 # OS/Editor
 .DS_Store
 Thumbs.db

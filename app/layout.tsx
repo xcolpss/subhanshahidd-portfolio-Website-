@@ -1,69 +1,138 @@
-﻿// app/layout.tsx
-import './globals.css';
-import type { Metadata, Viewport } from 'next';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/footer';
+import "./globals.css";
+import type { Metadata, Viewport } from "next";
+import { Barlow_Condensed, Manrope, IBM_Plex_Mono } from "next/font/google";
+
+const barlowCondensed = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["500", "600", "700", "800"],
+  style: ["normal", "italic"],
+  variable: "--font-condensed",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  // Prevent Next.js OG/Twitter warnings
-  metadataBase: new URL('https://subhan-portfolionew.vercel.app'),
-
-  title: 'Subhan Shahid — Multimedia Artist (Video Editing, VFX/CGI, 3D/UE5)',
+  metadataBase: new URL("https://subhanshahidd.vercel.app"),
+  title: {
+    default:
+      "Subhan Shahid Creative Studio — Long-Form Video Editor, 3D/CGI & VFX Production Partner",
+    template: "%s — Subhan Shahid Creative Studio",
+  },
   description:
-    'Portfolio of Subhan Shahid: high-impact video editing, cinematic color, VFX/CGI, and Unreal Engine scenes.',
-  icons: { icon: '/logo.png' },
-
+    "Your reliable long-term creative production partner since 2016. Long-form YouTube video editing, ongoing channel production, 3D/CGI, Unreal Engine VFX, YouTube thumbnails, and graphic design for creators, agencies, and businesses worldwide.",
+  keywords: [
+    "freelance video editor",
+    "long-form video editor",
+    "YouTube video editor",
+    "video production partner",
+    "3D artist",
+    "CGI artist",
+    "VFX artist",
+    "Unreal Engine artist",
+    "graphic designer",
+    "creative production studio",
+  ],
+  icons: { icon: "/images/branding/LOGO.png" },
   openGraph: {
-    type: 'website',
-    url: 'https://subhan-portfolionew.vercel.app',
-    title: 'Subhan Shahid — Portfolio',
-    siteName: 'Subhan Shahid',
-    images: ['/hero.jpg'],
+    type: "website",
+    title:
+      "Subhan Shahid Creative Studio — Reliable Long-Term Creative Production Partner",
+    description:
+      "Long-form video editing, ongoing YouTube channel support, 3D/CGI, Unreal Engine VFX, thumbnails, and graphic design for international creators, agencies, and brands.",
+    siteName: "Subhan Shahid Creative Studio",
+    images: ["/images/portraits/Original high-resolution professional portrait.png"],
   },
-
   twitter: {
-    card: 'summary_large_image',
-    title: 'Subhan Shahid — Portfolio',
-    images: ['/hero.jpg'],
+    card: "summary_large_image",
+    title: "Subhan Shahid Creative Studio — Video Editing, 3D/CGI & VFX Partner",
+    description:
+      "Long-form video editing, recurring YouTube production, 3D/CGI, Unreal Engine VFX & graphic design since 2016.",
+    images: ["/images/portraits/Original high-resolution professional portrait.png"],
   },
+};
+
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      name: "Subhan Shahid",
+      jobTitle: "Video Editor, 3D/CGI & VFX Director",
+      url: "https://subhanshahidd.vercel.app",
+      email: "mailto:rajasubhanahmed@gmail.com",
+      sameAs: [
+        "https://www.upwork.com/freelancers/subhanshahid",
+        "https://www.instagram.com/subhanshahidd",
+      ],
+      knowsAbout: [
+        "Long-Form Video Editing",
+        "YouTube Video Editing",
+        "3D CGI",
+        "Unreal Engine",
+        "VFX Compositing",
+        "Graphic Design",
+        "Photoshop",
+        "YouTube Thumbnails",
+      ],
+    },
+    {
+      "@type": "ProfessionalService",
+      name: "Subhan Shahid Creative Studio",
+      url: "https://subhanshahidd.vercel.app",
+      description:
+        "Independent creative production studio offering long-form video editing, ongoing weekly and monthly channel support, 3D/CGI, Unreal Engine VFX, thumbnails, and graphic design worldwide.",
+      areaServed: ["US", "GB", "CA", "AE", "Worldwide"],
+      foundingDate: "2016",
+      email: "rajasubhanahmed@gmail.com",
+    },
+  ],
 };
 
 export const viewport: Viewport = {
-  width: 'device-width',
+  width: "device-width",
   initialScale: 1,
-  themeColor: '#0a0e1a',
+  themeColor: "#111820",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={`${barlowCondensed.variable} ${manrope.variable} ${plexMono.variable}`}
+    >
       <head>
-        {/* Speed up first YouTube play (showcase, reels, etc.) */}
         <link rel="preconnect" href="https://www.youtube-nocookie.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://i.ytimg.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://www.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://www.google.com" crossOrigin="anonymous" />
-
-        {/* Canonical link for SEO */}
-        <link rel="canonical" href="https://subhan-portfolionew.vercel.app/" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+        />
       </head>
-
-      <body className="min-h-screen bg-[var(--bg)] text-ink antialiased">
-        {/* Accessible skip link for keyboard users */}
+      <body className="min-h-screen bg-offwhite text-charcoal font-sans antialiased paper-texture">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[1000] focus:rounded-md focus:bg-black/70 focus:px-3 focus:py-2 focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-signal focus:px-4 focus:py-2 focus:font-condensed focus:text-sm focus:font-bold focus:uppercase focus:text-charcoal"
         >
           Skip to content
         </a>
-
-        <Navbar />
-
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-
-        <Footer />
+        {children}
       </body>
     </html>
   );

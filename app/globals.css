@@ -1,16 +1,295 @@
-﻿@tailwind base;
+@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
+:root {
+  --electric: #087cf0;
+  --signal: #ffd600;
+  --charcoal: #111820;
+  --offwhite: #f3f0e8;
+  --paper: #f3f0e8;
+  --paper-alt: #e7e2d6;
+  --paper-card: #ffffff;
+  --darkroom: #111820;
+  --ink: #111820;
+  --ink-muted: #4e5a68;
+  --cobalt: #087cf0;
+  --coral: #ffd600;
+  --rule: rgba(17, 24, 32, 0.14);
+  --rule-strong: rgba(17, 24, 32, 0.28);
 }
 
-/* Hide scrollbars for clean carousel tracking */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+html {
+  scroll-behavior: smooth;
+  background-color: var(--offwhite);
+  color: var(--charcoal);
 }
+
+body {
+  background-color: var(--offwhite);
+  color: var(--charcoal);
+  overflow-x: clip;
+}
+
+/* Distressed editorial paper texture */
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(17, 24, 32, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(8, 124, 240, 0.025) 1px, transparent 0);
+  background-size: 24px 24px, 48px 48px;
+  background-position: 0 0, 12px 12px;
+}
+
+.halftone-dots {
+  background-image: radial-gradient(rgba(17, 24, 32, 0.22) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+.halftone-dots-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+.diagonal-stripes-blue {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    #087cf0 0px,
+    #087cf0 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+.diagonal-stripes-yellow {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    #ffd600 0px,
+    #ffd600 8px,
+    transparent 8px,
+    transparent 18px
+  );
+}
+
+/* Recognizable 35mm film sprocket perforations */
+.film-sprockets {
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 8px,
+    rgba(243, 240, 232, 0.85) 8px,
+    rgba(243, 240, 232, 0.85) 18px,
+    transparent 18px,
+    transparent 28px
+  );
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(17, 24, 32, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 24, 32, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.tech-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Barlow Condensed ExtraBold Italic Display Typography */
+.hf-hero-name {
+  font-size: clamp(3rem, 7.2vw, 6.2rem);
+  line-height: 0.9;
+  letter-spacing: -0.015em;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.display-section {
+  font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  font-weight: 800;
+  font-style: italic;
+}
+
+/* Subtle animated viewfinder bracket pulse */
+@keyframes bracket-focus {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(0.985);
+    opacity: 0.72;
+  }
+}
+
+.animate-viewfinder {
+  animation: bracket-focus 3.6s ease-in-out infinite;
+}
+
+/* Scroll reveal */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth fade-slide for interactive tab/toolkit switches */
+@keyframes panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-enter {
+  animation: panel-enter 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Smooth horizontal filmstrip, film-band & review rail marquee */
+@keyframes review-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.reviews-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: review-marquee 58s linear infinite;
+  will-change: transform;
+}
+
+.reviews-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+.filmstrip-track {
+  display: flex;
+  width: max-content;
+  animation: review-marquee var(--strip-duration, 48s) linear infinite;
+  will-change: transform;
+}
+
+.filmstrip-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+/* Interactive Focus System: hovered/focused card elevates, neighbours softly recede (desktop pointer only) */
+@media (hover: hover) and (pointer: fine) {
+  .focus-track:has(.focus-card:hover) .focus-card:not(:hover),
+  .focus-track:has(.focus-card:focus-within) .focus-card:not(:focus-within) {
+    opacity: 0.58;
+    transform: scale(0.975);
+  }
+  .focus-track .focus-card {
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 280ms ease,
+      box-shadow 280ms ease,
+      border-color 280ms ease;
+  }
+  .focus-track .focus-card:hover,
+  .focus-track .focus-card:focus-within {
+    position: relative;
+    z-index: 20;
+    opacity: 1;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 22px 46px -16px rgba(8, 124, 240, 0.38), 0 0 0 2px #ffd600;
+  }
+}
+
+/* Smooth momentum horizontal touch swipe on mobile — zero visible scrollbars globally */
+.swipe-rail {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.swipe-rail::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+/* Cinema Theatre entrance animation */
+@keyframes theatre-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-theatre-in {
+  animation: theatre-in 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Signal Yellow 35mm Film Strip Ribbon (Hero Portrait Hover / Tap Reveal against Warm Off-White) */
+.yellow-film-ribbon {
+  background-color: #ffd600;
+  border-top: 2px solid #111820;
+  border-bottom: 2px solid #111820;
+  box-shadow: 0 12px 28px rgba(17, 24, 32, 0.28);
+}
+
+.yellow-film-sprockets {
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 8px,
+    #111820 8px,
+    #111820 18px,
+    transparent 18px,
+    transparent 28px
+  );
+}
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+::selection {
+  background-color: #ffd600;
+  color: #111820;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-hidden {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-viewfinder,
+  .animate-panel-enter,
+  .reviews-marquee-track,
+  .filmstrip-track {
+    animation: none;
+  }
 }

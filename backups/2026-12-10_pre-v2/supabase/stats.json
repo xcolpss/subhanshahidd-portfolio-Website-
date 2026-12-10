@@ -1,0 +1,26 @@
+﻿[
+    {
+        "id":  "1e81dc3f-1647-4eb2-9859-363ff16363c2",
+        "label":  "Client Retention",
+        "value":  "91%",
+        "display_order":  4
+    },
+    {
+        "id":  "4cb8ce21-1c60-4f2e-b6c5-37e0b47631b2",
+        "label":  "Projects Completed",
+        "value":  "45+",
+        "display_order":  1
+    },
+    {
+        "id":  "973ad5e4-b7bc-46e4-9f41-ceed64093470",
+        "label":  "Years Experience",
+        "value":  "9+",
+        "display_order":  3
+    },
+    {
+        "id":  "86d04aec-e658-496a-a7bc-116670e85a84",
+        "label":  "Satisfied Clients",
+        "value":  "29+",
+        "display_order":  2
+    }
+]
