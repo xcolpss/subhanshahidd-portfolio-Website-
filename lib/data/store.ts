@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import type { PortfolioDatabase } from "@/lib/types";
 import { INITIAL_DB } from "@/lib/seed-data";
+import { normalizeProjectCategory } from "@/lib/categories";
 
 const IS_SERVERLESS = Boolean(process.env.VERCEL);
 const LOCAL_DB_DIR = IS_SERVERLESS
@@ -44,7 +45,7 @@ const REAL_SHOWCASE_UPDATES: Record<
   },
 };
 
-function migrateToV6(db: PortfolioDatabase): PortfolioDatabase {
+function migrateToV7(db: PortfolioDatabase): PortfolioDatabase {
   const updatedProjects = db.projects.map((p) => {
     const patch = p.youtube_id ? REAL_SHOWCASE_UPDATES[p.youtube_id] : undefined;
     if (patch) {
@@ -56,7 +57,10 @@ function migrateToV6(db: PortfolioDatabase): PortfolioDatabase {
         featured: patch.featured,
       };
     }
-    return p;
+    return {
+      ...p,
+      category: normalizeProjectCategory(p),
+    };
   });
 
   // Put the 4 real featured projects cleanly at the front of display_order
@@ -67,7 +71,7 @@ function migrateToV6(db: PortfolioDatabase): PortfolioDatabase {
 
   return {
     ...db,
-    version: 6,
+    version: 7,
     projects: ordered,
     updated_at: new Date().toISOString(),
   };
@@ -79,15 +83,15 @@ function ensureLocalDb(): PortfolioDatabase {
       fs.mkdirSync(LOCAL_DB_DIR, { recursive: true });
     }
     if (!fs.existsSync(LOCAL_DB_PATH)) {
-      const initial = migrateToV6(structuredClone(INITIAL_DB));
+      const initial = migrateToV7(structuredClone(INITIAL_DB));
       fs.writeFileSync(LOCAL_DB_PATH, JSON.stringify(initial, null, 2), "utf8");
       memoryFallbackDb = initial;
       return initial;
     }
     const raw = fs.readFileSync(LOCAL_DB_PATH, "utf8");
     const parsed = JSON.parse(raw) as PortfolioDatabase;
-    if (!parsed.version || parsed.version < 6) {
-      const upgraded = migrateToV6(parsed);
+    if (!parsed.version || parsed.version < 7) {
+      const upgraded = migrateToV7(parsed);
       fs.writeFileSync(LOCAL_DB_PATH, JSON.stringify(upgraded, null, 2), "utf8");
       memoryFallbackDb = upgraded;
       return upgraded;
@@ -96,7 +100,7 @@ function ensureLocalDb(): PortfolioDatabase {
     return parsed;
   } catch {
     if (!memoryFallbackDb) {
-      memoryFallbackDb = migrateToV6(structuredClone(INITIAL_DB));
+      memoryFallbackDb = migrateToV7(structuredClone(INITIAL_DB));
     }
     return memoryFallbackDb;
   }
@@ -134,7 +138,11 @@ export async function getPublicPortfolioData() {
     profile: db.profile,
     stats: sortOrder(db.stats),
     categories: sortOrder(db.categories),
-    projects: sortOrder(db.projects.filter((p) => p.status === "published")),
+    projects: sortOrder(
+      db.projects
+        .filter((p) => p.status === "published")
+        .map((p) => ({ ...p, category: normalizeProjectCategory(p) }))
+    ),
     services: sortOrder(db.services.filter((s) => s.status === "published")),
     experience: sortOrder(
       db.experience.filter((e) => e.status === "published" && e.kind === "experience")

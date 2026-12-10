@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Play, Maximize2, ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import type { CategoryItem, ProjectItem, ServiceItem } from "@/lib/types";
+import { matchesCategory } from "@/lib/categories";
 import { resolveDisplayImageUrl } from "@/lib/media-url";
 import { youtubeThumbUrl } from "@/lib/youtube";
 import { EditorialSectionHeader } from "@/components/ui/DirectorMarks";
@@ -148,9 +149,7 @@ export default function StudioPortfolioHub({
 
   const categoryProjects = useMemo(() => {
     if (activeCategory === "all") return projects;
-    return projects.filter(
-      (p) => p.category.toLowerCase() === activeCategory.toLowerCase()
-    );
+    return projects.filter((p) => matchesCategory(p, activeCategory));
   }, [activeCategory, projects]);
 
   // Featured case-study spotlight projects for the selected discipline (prioritizing real described/featured projects)
@@ -302,12 +301,11 @@ export default function StudioPortfolioHub({
             <SwipeRail className="mb-5 flex gap-2.5 pb-1 lg:grid lg:grid-cols-4 lg:gap-3 lg:overflow-visible lg:pb-0">
               {services.map((svc) => {
                 const isActive = activeService?.id === svc.id;
-                const count = projects.filter(
-                  (p) =>
-                    p.category.toLowerCase() === svc.title.toLowerCase() ||
-                    categories
-                      .find((c) => c.slug === svc.category_slug)
-                      ?.name.toLowerCase() === p.category.toLowerCase()
+                const matchedCategoryName =
+                  categories.find((c) => c.slug === svc.category_slug)?.name ||
+                  svc.title;
+                const count = projects.filter((p) =>
+                  matchesCategory(p, matchedCategoryName)
                 ).length;
 
                 return (
@@ -557,9 +555,7 @@ export default function StudioPortfolioHub({
               </button>
             )}
             {categories.map((cat) => {
-              const count = projects.filter(
-                (p) => p.category.toLowerCase() === cat.name.toLowerCase()
-              ).length;
+              const count = projects.filter((p) => matchesCategory(p, cat.name)).length;
               const isSelected = activeCategory === cat.name;
               return (
                 <button
